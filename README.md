@@ -1,33 +1,44 @@
-# Automated-Bank-Reconciliation
-**Project Overview**
-An automated accounting tool developed to simplify bank reconciliations, reduce manual transaction matching and identify potential accounting discrepancies.
+# Automated Bank Reconciliation Tool
 
-**How It Works**
+## Project Overview
+
+An automated accounting tool designed to simplify bank reconciliations, reduce manual work and identify potential accounting discrepancies.
+
+## Project Results
+
+- 200 sample transaction records processed
+- 6 automated Excel worksheets generated
+- Potential discrepancies flagged for investigation
+- Proposed journal entries generated for review
+- Automated financial control checks performed
+
+## How It Works
+
 1. Imports bank statement and general ledger records.
 2. Automatically matches corresponding transactions.
-3. Identifies potential discrepancies, timing differences and duplicate transactions.
-4. Generates proposed journal entries for review.
-5. Produces a comprehensive Excel reconciliation report.
+3. Flags potential errors, duplicates and timing differences.
+4. Generates proposed accounting adjustments.
+5. Produces a comprehensive Excel report.
 
-**Project Results**
-Processed 200 sample transaction records.
-Generated six automated Excel worksheets.
-Flagged unmatched transactions for investigation.
-Performed automated control checks.
+## Excel Report
 
-**Excel Report**
-The final report includes:
-Executive Dashboard
-Bank Reconciliation
-Matched Transactions
-Exceptions
-Proposed Journal Entries
-Control Checks
+| Worksheet | Purpose |
+|---|---|
+| Executive Dashboard | Summary of reconciliation results |
+| Bank Reconciliation | Cash balance reconciliation |
+| Matched Transactions | Automatically matched records |
+| Exceptions | Discrepancies requiring investigation |
+| Proposed Journal Entries | Suggested accounting adjustments |
+| Control Checks | Financial data validation |
 
-**Technologies Used**
+## Technologies Used
+
 Python | OpenAI Codex | Visual Studio Code | Microsoft Excel
 
-**View the Completed Project**
+## View the Completed Project
+
 [Download the Excel Reconciliation Report](https://github.com/10haseeb/Automated-Bank-Reconciliation/raw/refs/heads/main/reconciliation_report.xlsx)
 
-All financial data used in this project is fictional. Proposed adjustments require human review and approval.
+---
+
+*All financial data is fictional. Proposed adjustments require human review and approval.*
