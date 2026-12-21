@@ -12,6 +12,15 @@ An automated accounting tool designed to simplify bank reconciliations, reduce m
 - Proposed journal entries generated for review
 - Automated financial control checks performed
 
+## Project Preview
+
+### Executive Dashboard
+
+![Executive Dashboard](DASHBOARD.PNG)
+
+### Bank Reconciliation
+
+![Bank Reconciliation](BANK RECONCILLIATION.PNG)
 ## How It Works
 
 1. Imports bank statement and general ledger records.
