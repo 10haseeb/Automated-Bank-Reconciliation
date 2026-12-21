@@ -20,7 +20,7 @@ An automated accounting tool designed to simplify bank reconciliations, reduce m
 
 ### Bank Reconciliation
 
-![Bank Reconciliation](BANK RECONCILLIATION.PNG)
+![Bank Reconciliation](BANK.RECONCILLIATION.PNG)
 ## How It Works
 
 1. Imports bank statement and general ledger records.
