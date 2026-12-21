@@ -46,7 +46,14 @@ Python | OpenAI Codex | Visual Studio Code | Microsoft Excel
 
 ## View the Completed Project
 
-[Download the Excel Reconciliation Report](https://github.com/10haseeb/Automated-Bank-Reconciliation/raw/refs/heads/main/reconciliation_report.xlsx)
+### Input Data
+
+- [Download Sample Bank Statement](https://github.com/10haseeb/Automated-Bank-Reconciliation/raw/refs/heads/main/bank_statement.xlsx)
+- [Download Sample General Ledger](https://github.com/10haseeb/Automated-Bank-Reconciliation/raw/refs/heads/main/general_ledger.xlsx)
+
+### Automated Output
+
+- [Download the Excel Reconciliation Report](https://github.com/10haseeb/Automated-Bank-Reconciliation/raw/refs/heads/main/reconciliation_report.xlsx)
 
 ---
 
