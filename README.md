@@ -7,6 +7,7 @@ An automated accounting tool developed to simplify bank reconciliations, reduce 
 3. Identifies potential discrepancies, timing differences and duplicate transactions.
 4. Generates proposed journal entries for review.
 5. Produces a comprehensive Excel reconciliation report.
+
 **Project Results**
 Processed 200 sample transaction records.
 Generated six automated Excel worksheets.
