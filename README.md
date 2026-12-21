@@ -28,5 +28,5 @@ Control Checks
 Python | OpenAI Codex | Visual Studio Code | Microsoft Excel
 
 **View the Completed Project**
-Download the Excel Reconciliation Report
+[Download the Excel Reconciliation Report](https://github.com/10haseeb/Automated-Bank-Reconciliation/raw/refs/heads/main/reconciliation_report.xlsx)
 All financial data used in this project is fictional. Proposed adjustments require human review and approval.
