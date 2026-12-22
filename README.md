@@ -57,4 +57,4 @@ Python | OpenAI Codex | Visual Studio Code | Microsoft Excel
 
 ---
 
-*All financial data is fictional. Proposed adjustments require human review and approval.*
+*All financial data is fictional
